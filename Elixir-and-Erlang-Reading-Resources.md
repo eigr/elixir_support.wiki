@@ -1,2 +1,0 @@
-- Adopting Erlang, https://adoptingerlang.org/docs/introduction/
-- The BEAM Book, https://blog.stenmans.org/theBeamBook/
